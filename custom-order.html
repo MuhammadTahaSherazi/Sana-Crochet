@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Custom Orders · Made To Order · Sana Crochet</title>
+  <meta name="description" content="Request a custom crochet order at Sana Crochet — choose colours, size and design, upload a reference image, and we'll make it by hand.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='11' fill='%23b85c38'/%3E%3Ctext x='12' y='17' font-size='13' text-anchor='middle' fill='%23fff' font-family='Georgia'%3ES%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="topbar">Handmade to order · Free shipping over <strong>$75</strong> <span class="topbar-note">— use code WELCOME10</span></div>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Sana Crochet home">
+        <span class="brand-mark">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 6.5a5.5 5.5 0 0 1 5.5 5.5"/><path d="M12 9a3 3 0 0 1 3 3"/><path d="M6.5 21l9-9"/></svg>
+        </span>
+        <span>
+          <span class="brand-name">Sana <span>Crochet</span></span>
+          <span class="brand-tag">Handmade with heart</span>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="about.html">Our Story</a>
+        <a href="custom-order.html" class="active">Custom Orders</a>
+        <a href="care-guide.html">Care Guide</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <a class="icon-btn" href="shop.html" aria-label="Search products">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+        </a>
+        <a class="icon-btn" href="testimonials.html" aria-label="Customer reviews">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.5-1.3 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.2 3 5.5l7 6Z"/></svg>
+        </a>
+        <button class="icon-btn cart-toggle" aria-label="Open cart">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="badge cart-badge hidden">0</span>
+        </button>
+        <button class="icon-btn nav-toggle" aria-label="Open menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="mobile-nav" aria-label="Mobile">
+    <div class="mobile-nav-head">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 6.5a5.5 5.5 0 0 1 5.5 5.5"/><path d="M12 9a3 3 0 0 1 3 3"/><path d="M6.5 21l9-9"/></svg>
+        </span>
+        <span>
+          <span class="brand-name">Sana <span>Crochet</span></span>
+          <span class="brand-tag">Handmade with heart</span>
+        </span>
+      </a>
+      <button class="icon-btn mobile-nav-close" aria-label="Close menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <div class="mobile-nav-links">
+      <a href="index.html">Home <span>→</span></a>
+      <a href="shop.html">Shop <span>→</span></a>
+      <a href="about.html">Our Story <span>→</span></a>
+      <a href="custom-order.html">Custom Orders <span>→</span></a>
+      <a href="care-guide.html">Care Guide <span>→</span></a>
+      <a href="testimonials.html">Reviews <span>→</span></a>
+      <a href="contact.html">Contact <span>→</span></a>
+    </div>
+    <div class="mobile-nav-foot">
+      <a class="btn btn--primary btn--block" href="custom-order.html">Request a custom order</a>
+      <div class="mobile-nav-social">
+        <a class="icon-btn" href="https://instagram.com/sanacrochet" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+        </a>
+        <a class="icon-btn" href="https://facebook.com/sanacrochet" aria-label="Facebook">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+
+    <section class="page-hero">
+      <div class="container">
+        <div class="crumbs"><a href="index.html">Home</a><span class="sep">✦</span><span>Custom Orders</span></div>
+        <h1 class="page-title">Dream it, <span class="script">we'll crochet it</span></h1>
+        <p class="page-lead">Tell us your idea — a character, a colour, a size — and we'll bring it to life by hand. Every custom piece is a little collaboration between us and you.</p>
+      </div>
+    </section>
+
+    <!-- Steps -->
+    <section class="section section--tight">
+      <div class="container">
+        <div class="section-head section-head--center" data-reveal>
+          <span class="eyebrow eyebrow--center">How it works</span>
+          <h2 class="section-title">Four easy steps to your <span class="script">one-of-a-kind</span> piece</h2>
+        </div>
+        <div class="steps">
+          <div class="step" data-reveal>
+            <span class="st-ic" style="background:var(--terracotta)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg>
+            </span>
+            <h3>Tell us your idea</h3>
+            <p>Fill in the form — piece type, colours, size, and any reference photos. The more you share, the closer we get.</p>
+          </div>
+          <div class="step" data-reveal style="--d:.08s">
+            <span class="st-ic" style="background:var(--sage)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7.5-4.6-9.7-9A5.5 5.5 0 0 1 12 6.3 5.5 5.5 0 0 1 21.7 12c-2.2 4.4-9.7 9-9.7 9Z"/></svg>
+            </span>
+            <h3>We confirm &amp; quote</h3>
+            <p>Within 1–2 days you'll get a sketch, a yarn suggestion and a fixed price on WhatsApp or email. No surprises.</p>
+          </div>
+          <div class="step" data-reveal style="--d:.16s">
+            <span class="st-ic" style="background:var(--dusty-pink)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 6.5a5.5 5.5 0 0 1 5.5 5.5"/><path d="M12 9a3 3 0 0 1 3 3"/><path d="M6.5 21l9-9"/></svg>
+            </span>
+            <h3>We make it by hand</h3>
+            <p>Once you approve, we get crocheting. Most pieces take 2–5 days — and we share progress photos along the way.</p>
+          </div>
+          <div class="step" data-reveal style="--d:.24s">
+            <span class="st-ic" style="background:var(--gold)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5 9 7h6l4 5.5L15 18H9Z"/><circle cx="12" cy="12" r="9.5"/></svg>
+            </span>
+            <h3>It arrives at your door</h3>
+            <p>Safely packed, gift-ready and shipped with care. Then it's yours — a handmade piece no one else has.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Form -->
+    <section class="section section--tint" id="order-form">
+      <div class="container grid-2-3">
+        <div data-reveal="left">
+          <div class="form-card">
+            <span class="eyebrow">Start your order</span>
+            <h3>Tell us about your dream piece</h3>
+            <p class="fc-sub">Fields marked <span class="req" style="color:var(--terracotta)">*</span> are required. We reply within 1–2 working days.</p>
+
+            <form id="customForm">
+              <div class="form-grid">
+                <div class="form-field">
+                  <label>Full name <span class="req">*</span></label>
+                  <input type="text" id="coName" required placeholder="Your name">
+                </div>
+                <div class="form-field">
+                  <label>Phone / WhatsApp <span class="req">*</span></label>
+                  <input type="tel" id="coPhone" required placeholder="+1 555 000 0000">
+                </div>
+                <div class="form-field">
+                  <label>Email</label>
+                  <input type="email" id="coEmail" placeholder="you@email.com">
+                </div>
+                <div class="form-field">
+                  <label>What would you like made? <span class="req">*</span></label>
+                  <select id="coType" required>
+                    <option value="" disabled selected>Choose a piece type…</option>
+                    <option>Amigurumi toy / character</option>
+                    <option>Baby gift set</option>
+                    <option>Blanket / throw</option>
+                    <option>Bag / tote</option>
+                    <option>Home decor (macramé, doily, basket)</option>
+                    <option>Flowers / bouquet</option>
+                    <option>Hat / wearables</option>
+                    <option>Something completely new</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-field form-field--full mt-2">
+                <label>Colour palette <span class="req">*</span></label>
+                <div class="swatches" id="coSwatches">
+                  <button class="swatch" style="background:#cf9f95" data-c="#cf9f95" title="Dusty Pink" aria-label="Dusty Pink"></button>
+                  <button class="swatch" style="background:#b85c38" data-c="#b85c38" title="Terracotta" aria-label="Terracotta"></button>
+                  <button class="swatch" style="background:#7c9070" data-c="#7c9070" title="Sage" aria-label="Sage"></button>
+                  <button class="swatch" style="background:#ece2cf" data-c="#ece2cf" title="Beige" aria-label="Beige"></button>
+                  <button class="swatch" style="background:#f5eee1" data-c="#f5eee1" title="Cream" aria-label="Cream"></button>
+                  <button class="swatch" style="background:#5f564d" data-c="#5f564d" title="Warm Brown" aria-label="Warm Brown"></button>
+                  <button class="swatch" style="background:#c9a227" data-c="#c9a227" title="Golden" aria-label="Golden"></button>
+                </div>
+                <span class="form-hint">Choose one or several — mention the exact mix in your message.</span>
+              </div>
+
+              <div class="form-grid mt-2">
+                <div class="form-field">
+                  <label>Approximate size</label>
+                  <select id="coSize">
+                    <option value="" selected>Pick a size range…</option>
+                    <option>Small (hand-size / accessory)</option>
+                    <option>Medium (cushion / tote)</option>
+                    <option>Large (blanket / big toy)</option>
+                    <option>Not sure — advise me</option>
+                  </select>
+                </div>
+                <div class="form-field">
+                  <label>Needed by (optional)</label>
+                  <input type="date" id="coDate">
+                </div>
+              </div>
+
+              <div class="form-field form-field--full mt-2">
+                <label>Describe your piece <span class="req">*</span></label>
+                <textarea id="coDesc" required placeholder="e.g. A 30 cm bunny in dusty pink and cream, with a sage scarf, for a baby shower on the 20th…"></textarea>
+              </div>
+
+              <div class="form-field form-field--full mt-2" data-upload>
+                <label>Reference image (optional)</label>
+                <div class="file-drop">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m17 8-5-5-5 5"/><path d="M12 3v12"/></svg>
+                  <b>Drag &amp; drop your photo here</b>
+                  <span>or click to browse · JPG, PNG up to 5 MB</span>
+                  <input type="file" accept="image/*" multiple hidden>
+                </div>
+                <div class="upload-preview" data-upload-preview></div>
+                <div class="file-name"></div>
+              </div>
+
+              <div class="form-field form-field--full mt-2">
+                <label>Estimated budget (optional)</label>
+                <select id="coBudget">
+                  <option value="" selected>Select a range…</option>
+                  <option>Under $30</option>
+                  <option>$30 – $60</option>
+                  <option>$60 – $120</option>
+                  <option>Over $120</option>
+                </select>
+              </div>
+
+              <div class="form-field form-field--full mt-2">
+                <label class="check-row">
+                  <input type="checkbox" id="coGift"> Make it gift-ready (wrapped with ribbon &amp; note) — +$4
+                </label>
+              </div>
+
+              <button class="btn btn--primary btn--lg btn--block mt-3" id="coSubmit" type="submit">
+                Send my order request
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:18px;height:18px"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </button>
+              <p class="form-hint text-center mt-2">Submitting opens WhatsApp with your details pre-filled — you can still edit before sending.</p>
+            </form>
+          </div>
+        </div>
+
+        <aside data-reveal="right" style="position:sticky; top:100px">
+          <div class="form-card" style="overflow:hidden; padding:0">
+            <div class="split-img" style="aspect-ratio:4/5; border-radius:0">
+              <img src="assets/images/opt/general/hands-craft.jpg" alt="Custom piece being made by hand" loading="lazy">
+            </div>
+            <div style="padding:26px">
+              <span class="eyebrow">Good to know</span>
+              <h3 style="font-size:1.3rem; margin:10px 0 6px">Made just for you</h3>
+              <ul class="split-points" style="margin:0">
+                <li>
+                  <span class="sp-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+                  <span><b>Free design advice</b><span>We'll sketch &amp; suggest before you commit.</span></span>
+                </li>
+                <li>
+                  <span class="sp-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+                  <span><b>Fixed price upfront</b><span>You approve the quote before we start.</span></span>
+                </li>
+                <li>
+                  <span class="sp-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+                  <span><b>Progress photos</b><span>Watch your piece come to life on WhatsApp.</span></span>
+                </li>
+                <li>
+                  <span class="sp-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+                  <span><b>Loved or remade</b><span>If it's not perfect, we make it right.</span></span>
+                </li>
+              </ul>
+              <a class="btn btn--wa btn--block mt-2" href="https://wa.me/15550123456" target="_blank" rel="noopener">
+                Or chat with us directly
+              </a>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head section-head--center" data-reveal>
+          <span class="eyebrow eyebrow--center">Questions?</span>
+          <h2 class="section-title">Custom order <span class="script">FAQ</span></h2>
+        </div>
+        <div style="max-width:760px; margin-inline:auto" data-reveal>
+          <div class="accordion">
+            <div class="acc-item">
+              <button class="acc-head">How much does a custom order cost? <span class="acc-ic">+</span></button>
+              <div class="acc-body"><div class="acc-inner">Pricing depends on materials, size and complexity. Most pieces land between $25 and $200. We always send you a fixed quote and a sketch before any work begins — you decide whether to go ahead.</div></div>
+            </div>
+            <div class="acc-item">
+              <button class="acc-head">How long does it take? <span class="acc-ic">+</span></button>
+              <div class="acc-body"><div class="acc-inner">Smaller pieces (hats, flowers, doilies) take 2–4 days; blankets and complex amigurumi can take up to 2 weeks depending on size and the studio queue. Your "needed by" date helps us plan.</div></div>
+            </div>
+            <div class="acc-item">
+              <button class="acc-head">Can I send my own design or picture? <span class="acc-ic">+</span></button>
+              <div class="acc-body"><div class="acc-inner">Absolutely — attach reference photos in the form, or message them to us on WhatsApp. We'll interpret your idea and suggest yarns, colours and a workable size.</div></div>
+            </div>
+            <div class="acc-item">
+              <button class="acc-head">How do I pay? <span class="acc-ic">+</span></button>
+              <div class="acc-body"><div class="acc-inner">After you approve the quote, we ask for a small deposit to reserve your place in the studio, with the balance due before shipping. We accept card, PayPal and WhatsApp payments.</div></div>
+            </div>
+            <div class="acc-item">
+              <button class="acc-head">What if I don't love the finished piece? <span class="acc-ic">+</span></button>
+              <div class="acc-body"><div class="acc-inner">Because we confirm colours and design before starting, mismatches are rare. If something's not right, we'll happily adjust or remake it — your happiness is part of the craft.</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section section--tight">
+      <div class="container">
+        <div class="cta-band" data-reveal>
+          <div class="cb-bg">
+            <img src="assets/images/opt/amigurumi/amigurumi-animals.jpg" alt="Handmade amigurumi characters" loading="lazy">
+          </div>
+          <div class="cb-inner">
+            <span class="eyebrow eyebrow--center" style="color:var(--beige)">Not sure yet?</span>
+            <h2>Browse the shop for <span class="script">inspiration</span></h2>
+            <p>Our full handmade collection is ready to ship — and everything can be recoloured or resized for you.</p>
+            <a class="btn btn--primary btn--lg" href="shop.html">Explore the collection</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <a class="brand" href="index.html">
+            <span class="brand-mark">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 6.5a5.5 5.5 0 0 1 5.5 5.5"/><path d="M12 9a3 3 0 0 1 3 3"/><path d="M6.5 21l9-9"/></svg>
+            </span>
+            <span>
+              <span class="brand-name">Sana <span>Crochet</span></span>
+              <span class="brand-tag">Handmade with heart</span>
+            </span>
+          </a>
+          <p class="footer-desc">Slow-made crochet pieces, lovingly crafted by hand. Every stitch tells a story.</p>
+          <div class="footer-social">
+            <a href="https://instagram.com/sanacrochet" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+            </a>
+            <a href="https://facebook.com/sanacrochet" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="https://wa.me/15550123456" aria-label="WhatsApp">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Zm5 14.2c-.2.6-1.2 1.2-1.7 1.2-.4.1-1 .1-1.6-.1a13 13 0 0 1-5.9-5.2c-.3-.6-.6-1.3-.5-2 .1-.6.5-1.1 1-1.4.2-.2.5-.2.7-.2h.5c.2 0 .4-.1.6.4l.7 1.6c.1.2 0 .4-.1.6l-.4.5c-.1.2-.2.3-.1.5a7 7 0 0 0 3.2 2.9c.2.1.3.1.5-.1l.7-.8c.2-.2.4-.2.6-.1l1.6.8c.2.1.4.2.4.4Z"/></svg>
+            </a>
+            <a href="mailto:hello@sanacrochet.com" aria-label="Email">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m2 7 10 6 10-6"/></svg>
+            </a>
+          </div>
+        </div>
+        <div>
+          <h4>Shop</h4>
+          <ul class="footer-links">
+            <li><a href="shop.html?category=toys">Amigurumi Toys</a></li>
+            <li><a href="shop.html?category=baby">Baby Gifts</a></li>
+            <li><a href="shop.html?category=blankets">Blankets &amp; Throws</a></li>
+            <li><a href="shop.html?category=decor">Home Decor</a></li>
+            <li><a href="shop.html?category=flowers">Flowers &amp; Doilies</a></li>
+            <li><a href="shop.html">All products</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <ul class="footer-links">
+            <li><a href="about.html">Our Story</a></li>
+            <li><a href="custom-order.html">Custom Orders</a></li>
+            <li><a href="testimonials.html">Customer Reviews</a></li>
+            <li><a href="care-guide.html">Care Guide</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Get in touch</h4>
+          <ul class="footer-contact">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>Studio 7, 42 Willow Lane,<br>Portland, OR 97201</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2Z"/></svg>
+              <a href="tel:+15550123456">+1 (555) 012-3456</a>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m2 7 10 6 10-6"/></svg>
+              <a href="mailto:hello@sanacrochet.com">hello@sanacrochet.com</a>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="M12 6.5V12l3.5 2"/></svg>
+              <span>Mon–Sat · 9:00–18:00</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> Sana Crochet · Handmade with love, stitch by stitch.</span>
+        <span>Card · PayPal · WhatsApp Payments</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="overlay"></div>
+  <div class="cart-drawer" aria-label="Shopping cart">
+    <div class="cd-head">
+      <h3>Your basket</h3>
+      <button class="cd-close" aria-label="Close cart">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <div class="cd-body"></div>
+    <div class="cd-foot"></div>
+  </div>
+  <div class="toast-wrap"></div>
+  <a class="wa-float" href="https://wa.me/15550123456" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Zm5 14.2c-.2.6-1.2 1.2-1.7 1.2-.4.1-1 .1-1.6-.1a13 13 0 0 1-5.9-5.2c-.3-.6-.6-1.3-.5-2 .1-.6.5-1.1 1-1.4.2-.2.5-.2.7-.2h.5c.2 0 .4-.1.6.4l.7 1.6c.1.2 0 .4-.1.6l-.4.5c-.1.2-.2.3-.1.5a7 7 0 0 0 3.2 2.9c.2.1.3.1.5-.1l.7-.8c.2-.2.4-.2.6-.1l1.6.8c.2.1.4.2.4.4Z"/></svg>
+  </a>
+  <button class="to-top" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m18 15-6-6-6 6"/></svg>
+  </button>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    (function () {
+      var form = document.getElementById("customForm");
+      if (!form) return;
+
+      var swatches = Array.prototype.slice.call(document.querySelectorAll("#coSwatches .swatch"));
+      swatches.forEach(function (s) {
+        s.addEventListener("click", function () {
+          s.classList.toggle("active");
+        });
+      });
+
+      form.addEventListener("submit", function (e) {
+        e.preventDefault();
+        function val(id) {
+          var el = document.getElementById(id);
+          return el ? el.value.trim() : "";
+        }
+        var name = val("coName");
+        var phone = val("coPhone");
+        var type = val("coType");
+        var desc = val("coDesc");
+        var size = val("coSize");
+        var date = val("coDate");
+        var budget = val("coBudget");
+        var gift = document.getElementById("coGift").checked;
+
+        var palette = swatches.filter(function (s) { return s.classList.contains("active"); }).map(function (s) {
+          var t = s.getAttribute("title"); return t;
+        }).join(", ");
+
+        var nl = "\n";
+        var msg = "Hello Sana Crochet! \uD83E\uDD76" + nl + nl +
+          "*Custom order request*" + nl + nl +
+          "\uD83D\uDC64 Name: " + name + nl +
+          "\uD83D\uDCF1 Phone: " + phone + nl +
+          "\uD83E\uDDE1 Piece: " + type + nl +
+          (palette ? "\uD83C\uDFA8 Colours: " + palette + nl : "") +
+          (size ? "\uD83D\uDCCF Size: " + size + nl : "") +
+          (date ? "\uD83D\uDDD3 Needed by: " + date + nl : "") +
+          (budget ? "\uD83D\uDCB0 Budget: " + budget + nl : "") +
+          (gift ? "\uD83C\uDF81 Gift-ready: yes" + nl : "") +
+          nl + "\uD83D\uDCDD Description:" + nl + desc;
+
+        window.open("https://wa.me/15550123456?text=" + encodeURIComponent(msg), "_blank");
+      });
+    })();
+  </script>
+</body>
+</html>
